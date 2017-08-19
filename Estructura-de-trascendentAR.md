@@ -18,4 +18,4 @@ Esta clase deriva de la clase PerpectiveCamera de libGDX, se modificó el métod
 2. ARToolKitManager (trascendentAR-core)
 Es la interface que comunica la plataforma (en este caso android) con la lógica de programación (core). Provee métodos para identificar y obtener posición de marcadores al igual que la matriz de trasnformación del objeto a desplegar por un marcador.
 3. ARLauncher (trascendentAR-android)
-Toda clase AndroidLauncher debe heredar de sta clase. Maneja todo lo relacionado al lado de Android, integra efectivamente ARToolKit y Libgdx pues maneja las capas de cámara y gráficas, también procesa los frames capturados por la cámara.
+Toda clase AndroidLauncher debe heredar de esta clase. Maneja todo lo relacionado al lado de Android, integra efectivamente ARToolKit y Libgdx pues maneja las capas de cámara y gráficas, también procesa los frames capturados por la cámara.
