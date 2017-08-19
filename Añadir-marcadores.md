@@ -1,6 +1,4 @@
-# Welcome to the trascendentAR wiki!
-
-## Añadir marcadores
+# Añadir marcadores
 0. espues de haber creado el marcador se agregan los archivos .patt en la carpeta Data ubicada en assets.
 
 1. Ahora debemos cargar los marcadores en la aplicación, esto se hace en **AndroidLauncher** en la función configureARScene() especificando un nombre o alias, tipo del marcador, ruta al archivo y tamaño. Se recomienda un tamaño mayor a 4 unidades para evitar problemas de recorte cuando la camara está muy cerca al marcador.
